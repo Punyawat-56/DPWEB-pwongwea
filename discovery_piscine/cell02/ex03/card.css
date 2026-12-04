@@ -1,0 +1,103 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #e2e8f0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #0f172a;
+  padding: 1.5rem;
+}
+
+.card {
+  width: 100%;
+  max-width: 340px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.14);
+  overflow: hidden;
+  text-align: center;
+}
+
+.card-header {
+  background-color: #0f172a;
+  color: #ffffff;
+  padding: 1rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.info-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.info-table td {
+  border: none;
+  padding: 0.5rem 1.25rem;
+}
+
+.avatar-cell {
+  padding-top: 1.5rem !important;
+}
+
+.avatar {
+  width: 112px;
+  height: 112px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #2563eb;
+}
+
+.login-cell {
+  font-size: 1.35rem;
+  font-weight: 700;
+  padding-top: 0.75rem !important;
+}
+
+.bio-cell {
+  color: #475569;
+  font-size: 0.95rem;
+}
+
+.social-cell {
+  padding: 0.9rem 1.25rem 1.25rem !important;
+}
+
+.social-cell a {
+  display: inline-block;
+  margin: 0 0.4rem;
+}
+
+.social-icon {
+  width: 28px;
+  height: 28px;
+  object-fit: cover;
+  border-radius: 6px;
+  transition: transform 0.2s ease;
+}
+
+.social-icon:hover {
+  transform: scale(1.12);
+}
+
+.contact-btn {
+  display: block;
+  width: 100%;
+  padding: 0.9rem;
+  background-color: #2563eb;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 700;
+  transition: background-color 0.2s ease;
+}
+
+.contact-btn:hover {
+  background-color: #1d4ed8;
+}
