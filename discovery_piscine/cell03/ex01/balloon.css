@@ -1,0 +1,27 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+.stage {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f8fafc;
+}
+
+.balloon {
+  width: 200px;
+  height: 200px;
+  background-color: red;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: width 0.12s ease, height 0.12s ease, background-color 0.12s ease;
+}
