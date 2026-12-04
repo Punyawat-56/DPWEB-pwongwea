@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Concert Ticket Booking — 50 Seats</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <img
+      class="hero-bg"
+      src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-Vpfs9Jcx9TVgUDFjXygz-ah2mhRHXnm6SH00aWslVjDOpy1hRCjg243f&s=10"
+      alt="Concert Main Poster"
+    />
+    <div class="hero-overlay">
+      <span class="badge">LIVE CONCERT • 50 SEATS</span>
+      <h1>MIDNIGHT PULSE LIVE 2026</h1>
+      <p>เลือกที่นั่งที่ต้องการได้สูงสุดครั้งละหลายที่นั่ง ระบบอัปเดตสถานะทันที</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="event-card">
+      <img
+        class="event-thumb"
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSH550q34lDc7bFrRi5KcQkY2Mini7me5SrB5NrOXR6WQ&s=10"
+        alt="Stage Show Preview"
+      />
+      <div class="event-info">
+        <h2>รายละเอียดการแสดง</h2>
+        <p><strong>โซนที่นั่งจำลอง:</strong> 50 ที่นั่ง (แถว A–E แถวละ 10 ที่นั่ง)</p>
+        <p><strong>ราคาบัตร:</strong> 1,500 บาท / ที่นั่ง</p>
+        <div class="legend">
+          <span><i class="dot available"></i> ว่าง</span>
+          <span><i class="dot selected"></i> กำลังเลือก</span>
+          <span><i class="dot booked"></i> จองแล้ว</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking-grid">
+      <div class="stage-panel">
+        <div class="stage-screen">STAGE / เวทีการแสดง</div>
+        <div id="seat-map" class="seat-map" aria-label="50 Seat Map"></div>
+        <div class="panel-actions">
+          <button id="clear-selection-btn" type="button" class="btn-secondary">ล้างที่เลือก</button>
+          <button id="reset-demo-btn" type="button" class="btn-ghost">รีเซ็ตที่นั่งจำลอง (Demo)</button>
+        </div>
+      </div>
+
+      <aside class="summary-panel">
+        <h2>สรุปการจองบัตร</h2>
+        <div class="summary-row">
+          <span>ที่นั่งที่เลือก:</span>
+          <strong id="selected-seats-text">ยังไม่ได้เลือก</strong>
+        </div>
+        <div class="summary-row">
+          <span>จำนวนบัตร:</span>
+          <strong id="seat-count-text">0 ใบ</strong>
+        </div>
+        <div class="summary-row total">
+          <span>ราคารวม:</span>
+          <strong id="total-price-text">0 บาท</strong>
+        </div>
+
+        <form id="booking-form" class="booking-form">
+          <label for="buyer-name">ชื่อผู้จอง</label>
+          <input id="buyer-name" type="text" placeholder="เช่น Punyawat W." required />
+
+          <label for="buyer-contact">อีเมลหรือเบอร์โทร</label>
+          <input id="buyer-contact" type="text" placeholder="เช่น name@example.com หรือ 08x-xxx-xxxx" required />
+
+          <button id="confirm-btn" type="submit" class="btn-primary" disabled>ยืนยันการจอง</button>
+        </form>
+
+        <div id="status-message" class="status-message" role="status"></div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
