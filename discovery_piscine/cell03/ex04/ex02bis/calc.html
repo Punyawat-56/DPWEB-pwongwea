@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>It's over 9000</title>
+  <link rel="stylesheet" href="calc.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <main class="calc-wrapper">
+    <h1>Basic Calculator</h1>
+    <form id="calc-form" class="calc-form">
+      <input id="left-num" type="text" placeholder="Left number" aria-label="Left number" />
+      <select id="operator" aria-label="Operator">
+        <option value="+">+</option>
+        <option value="-">-</option>
+        <option value="*">*</option>
+        <option value="/">/</option>
+        <option value="%">%</option>
+      </select>
+      <input id="right-num" type="text" placeholder="Right number" aria-label="Right number" />
+      <input type="submit" value="Try me!" />
+    </form>
+  </main>
+
+  <script src="calc.js"></script>
+</body>
+</html>
